@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual env / local env
+.venv/
+.env
+
+# Local runtime data
+data/*.sqlite
+data/config.json
+*.log
+
+# OS/Editor
+.DS_Store

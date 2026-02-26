@@ -1,0 +1,24 @@
+# Steuerrelevante Felder (Zielschema)
+
+- vendor_name
+- vendor_address
+- vendor_vat_id
+- vendor_tax_number
+- invoice_number
+- invoice_date
+- service_date
+- due_date
+- net_amount
+- vat_rate
+- vat_amount
+- total_amount
+- currency
+- iban
+- bic
+- payment_reference
+- invoice_type (invoice|credit_note)
+- source_message_id
+- source_attachment_name
+- extraction_confidence
+- status (processed|review_needed|duplicate_skipped|error)
+- review_notes

@@ -1,0 +1,37 @@
+{
+  "gmail_env_path": "/absolute/path/to/your/gmail.env",
+  "whitelist_senders": [
+    "allowed-sender@example.com"
+  ],
+  "gmail": {
+    "query": "is:unread in:inbox has:attachment",
+    "max_results": 25,
+    "mark_as_read": true,
+    "labels": {
+      "processed": "invoice/processed",
+      "review": "invoice/review",
+      "error": "invoice/error"
+    }
+  },
+  "required_fields": [
+    "vendor_name",
+    "invoice_number",
+    "invoice_date",
+    "currency"
+  ],
+  "ocr_enabled": true,
+  "ocr_max_pages": 2,
+  "ocr_dpi": 150,
+  "adapter": "nocodb",
+  "nocodb": {
+    "url": "http://127.0.0.1:8080",
+    "api_token": "",
+    "api_token_env_path": "/absolute/path/to/your/nocodb.env",
+    "api_token_env_key": "NOCODB_API_TOKEN",
+    "base_id": "your_base_id",
+    "table_name": "your_table_id"
+  },
+  "sqlite": {
+    "path": "data/invoices.sqlite"
+  }
+}
